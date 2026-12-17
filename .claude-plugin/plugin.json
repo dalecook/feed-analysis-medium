@@ -1,0 +1,12 @@
+{
+  "name": "feed-analysis-medium",
+  "displayName": "Feed Analysis: Medium",
+  "version": "1.0.0",
+  "description": "Give it one Medium author's profile link. It reads that author's recent posts and writes a detailed, best-guess markdown analysis of their views by subject, with a TL;DR, a scope section and a list of claims to check.",
+  "author": { "name": "Dale Cook" },
+  "homepage": "https://github.com/dalecook/feed-analysis-medium",
+  "repository": "https://github.com/dalecook/feed-analysis-medium",
+  "license": "MIT",
+  "keywords": ["medium", "research", "analysis", "skill", "claude-in-chrome"],
+  "icon": "./.claude-plugin/icon.png"
+}

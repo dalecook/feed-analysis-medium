@@ -1,0 +1,12 @@
+{
+  "name": "dalecook-medium-tools",
+  "description": "Claude skills for researching what one author thinks, from their own public posts.",
+  "owner": { "name": "Dale Cook" },
+  "plugins": [
+    {
+      "name": "feed-analysis-medium",
+      "source": "./",
+      "description": "Analyse one Medium author's recent posts and write a best-guess markdown summary of their views by subject."
+    }
+  ]
+}
